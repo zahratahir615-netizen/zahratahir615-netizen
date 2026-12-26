@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Zahra Fatima 👋
 
-<!--
-**zahratahir615-netizen/zahratahir615-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Computer Science Student | 5th Semester
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+- I'm a Computer Science student.
+- Currently learning Web Development.
+- Interested in Software Development.
+- Exploring new technologies and programming skills.
+
+## 🛠️ Skills & Technologies
+- HTML
+- CSS
+- JavaScript
+- React
+- Python
+- C++
